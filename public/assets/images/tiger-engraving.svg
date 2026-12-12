@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640" role="img" aria-label="Minimal tiger head line engraving">
+  <g fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Main silhouette -->
+    <path stroke-width="7" d="M166 208 C137 157 119 105 126 64 C170 77 210 103 238 145 C288 126 352 126 402 145 C430 103 470 77 514 64 C521 105 503 157 474 208 C492 255 497 333 480 408 C463 485 416 540 320 579 C224 540 177 485 160 408 C143 333 148 255 166 208Z"/>
+    <!-- Brow and cheek contour -->
+    <path stroke-width="4.5" d="M171 239 C199 206 235 190 270 195 M370 195 C405 190 441 206 469 239"/>
+    <path stroke-width="4" d="M171 350 C188 401 214 442 255 465 M469 350 C452 401 426 442 385 465"/>
+    <path stroke-width="3.5" d="M208 462 C237 500 277 520 320 526 C363 520 403 500 432 462"/>
+    <!-- Ears -->
+    <path stroke-width="4" d="M151 176 C139 137 137 111 143 91 C176 112 202 138 220 172 M489 176 C501 137 503 111 497 91 C464 112 438 138 420 172"/>
+    <!-- Center forehead stripe -->
+    <path stroke-width="6" d="M320 145 C295 178 292 205 310 232 C318 243 322 253 320 266 C318 253 322 243 330 232 C348 205 345 178 320 145Z"/>
+    <path stroke-width="4" d="M270 156 C251 186 249 215 270 240 M370 156 C389 186 391 215 370 240"/>
+    <path stroke-width="4" d="M224 207 C210 238 214 263 239 282 M416 207 C430 238 426 263 401 282"/>
+    <path stroke-width="5" d="M178 276 C203 293 213 317 209 345 M462 276 C437 293 427 317 431 345"/>
+    <path stroke-width="3.5" d="M190 369 C218 378 239 399 250 424 M450 369 C422 378 401 399 390 424"/>
+    <!-- Eyes -->
+    <path stroke-width="6" d="M205 302 C226 281 255 279 280 300 C256 326 228 329 205 302Z M435 302 C414 281 385 279 360 300 C384 326 412 329 435 302Z"/>
+    <path stroke-width="3" d="M219 302 C238 293 255 294 269 303 M421 302 C402 293 385 294 371 303"/>
+    <circle cx="244" cy="302" r="8" fill="#ffffff" stroke="none"/><circle cx="396" cy="302" r="8" fill="#ffffff" stroke="none"/>
+    <!-- Muzzle and nose -->
+    <path stroke-width="4" d="M270 360 C280 342 298 334 320 334 C342 334 360 342 370 360 C362 391 343 408 320 410 C297 408 278 391 270 360Z"/>
+    <path stroke-width="6" d="M294 361 C303 349 311 347 320 352 C329 347 337 349 346 361 C338 382 329 388 320 388 C311 388 302 382 294 361Z"/>
+    <path stroke-width="3" d="M320 388 C320 412 304 423 286 426 M320 388 C320 412 336 423 354 426"/>
+    <path stroke-width="3" d="M286 426 C267 441 251 438 239 426 M354 426 C373 441 389 438 401 426"/>
+    <!-- Whisker follicles and whiskers -->
+    <g stroke-width="2.2"><circle cx="260" cy="388" r="3"/><circle cx="247" cy="402" r="3"/><circle cx="266" cy="410" r="3"/><circle cx="380" cy="388" r="3"/><circle cx="393" cy="402" r="3"/><circle cx="374" cy="410" r="3"/></g>
+    <path stroke-width="2.1" d="M252 401 C201 390 171 382 134 357 M250 414 C199 420 168 427 130 447 M385 401 C436 390 467 382 506 357 M390 414 C441 420 472 427 510 447"/>
+    <!-- Lower jaw etching -->
+    <path stroke-width="3" d="M260 474 C279 489 300 496 320 496 C340 496 361 489 380 474 M286 515 C304 523 336 523 354 515"/>
+    <!-- Fine cheek stripes -->
+    <path stroke-width="3.2" d="M170 314 C185 327 189 346 185 364 M470 314 C455 327 451 346 455 364 M196 247 C212 260 224 277 226 289 M444 247 C428 260 416 277 414 289"/>
+  </g>
+</svg>

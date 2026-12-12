@@ -1,0 +1,1 @@
+Image sources are rasterized through Canvas 2D and converted into positions/colors before being handed to rendering primitives. Keep edge extraction and sampling here; keep point animation and glow in rendering/particles.
